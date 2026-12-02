@@ -1,41 +1,41 @@
 # tw-clone 🐦
 
-Twitter/X benzeri, modern ve duyarlı bir sosyal medya arayüzü.
+A modern, responsive social media interface similar to Twitter/X.
 
-## Özellikler
+## Features
 
-- Gönderi oluşturma ve akışta görüntüleme
-- Beğeni bırakma ve beğeniyi geri alma
-- Gönderilerde metin arama
-- Gönderileri tarayıcının localStorage alanında saklama
-- Mobil uyumlu koyu tema
-- Keşfet, bildirim, mesaj ve profil için başlangıç arayüzü
+- Creating posts and viewing them in a feed
+- Liking and unliking posts
+- Searching for text within posts
+- Storing posts in the browser's `localStorage`
+- Mobile-friendly dark theme
+- Initial interfaces for Explore, Notifications, Messages, and Profile
 
-## Teknolojiler
+## Technologies
 
 - React
 - Vite
 - CSS
 - Lucide React
 
-## Kurulum
+## Setup
 
-Node.js kurulu olmalıdır.
+Node.js must be installed.
 
 ```bash
 npm install
 npm run dev
 ```
 
-Tarayıcıda Vite'ın gösterdiği yerel adresi aç.
+Open the local address provided by Vite in your browser.
 
-## Üretim derlemesi
+## Production Build
 
 ```bash
 npm run build
 npm run preview
 ```
 
-## Geliştirme notu
+## Development Note
 
-Bu ilk sürüm bir ön yüz prototipidir. Kullanıcı hesabı, gerçek zamanlı çevrim içi akış, görsel yükleme ve sunucu tarafı veri tabanı henüz bağlı değildir.
+This initial version is a front-end prototype. User accounts, real-time live feeds, image uploads, and a server-side database are not yet implemented.
